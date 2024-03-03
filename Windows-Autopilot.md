@@ -1,0 +1,7 @@
+**Windows Autopilot**
+
+[Doc Resumo do Windows Autopilot](https://learn.microsoft.com/pt-br/autopilot/) <br> 
+[Doc Introdução Windows Autopilot](https://learn.microsoft.com/pt-br/autopilot/windows-autopilot) <br>
+
+[Microsoft webinar em Português Entendendo Autopilot, Parte 1](https://www.youtube.com/watch?v=BTOwdD7bbys&t=1s) <br>
+[Microsoft webinar em Português Entendendo Autopilot, Parte 2](https://www.youtube.com/watch?v=82K9AbvQqbg&t=21s) <br>
