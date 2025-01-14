@@ -6,5 +6,5 @@
 [Intune Device Query](https://github.com/ugurkocde/IntuneDeviceQuery) - Scripts para consultas <br>
 [IntuneAssignmentChecker](https://github.com/ugurkocde/IntuneAssignmentChecker) - Relatórios do Intune - [[TOP]]<br>
 [Intune Device add and Remove Tool](https://endusersupports.com/index.php/2025/01/12/intune-device-add-and-remove-tool/) <br>
-
+[Backup e restauração do Intune](https://github.com/jseerden/IntuneBackupAndRestore) - Backup e Restor do Intune<br>
 
