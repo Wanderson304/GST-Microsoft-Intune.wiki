@@ -1,6 +1,7 @@
 **Scripts**
 
 [Scripts I](https://github.com/Stokomp/Powershell) - Marcos Paulo Stoko <br>
+[Scrips de remoção](https://github.com/Stokomp/Powershell/tree/main/Arquivos/Intune/Remo%C3%A7%C3%A3o%20de%20software) <br>
 
 **Outros**
 
