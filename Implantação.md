@@ -5,7 +5,7 @@
 [Doc Guia de migração: Configurar ou mudar para o Microsoft Intune](https://learn.microsoft.com/pt-br/mem/intune/fundamentals/deployment-guide-intune-setup?source=recommendations) <br>
 [Planilha gestão e controle de implantação](https://github.com/hrsoares/MWBR/tree/main/Cursos/Microsoft%20Intune) - [[TOP]]<br>
 
-[Microsoft Intune](https://www.youtube.com/playlist?list=PL8wOnGMkSNmTzgFoV1nx8i2BlBz2HRhQb) - [[Base Implantação]]  Aula 04 - 00:00 <br>
+[Microsoft Intune](https://www.youtube.com/playlist?list=PL8wOnGMkSNmTzgFoV1nx8i2BlBz2HRhQb) - [[Base Implantação]] <br>
 [Intune Adoption Kit](https://www.microsoft.com/en-us/download/details.aspx?id=58348) - Guias para usuários pós implantação <br>
 
 **Outros**
