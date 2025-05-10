@@ -7,3 +7,7 @@
 
 [Microsoft Intune](https://www.youtube.com/playlist?list=PL8wOnGMkSNmTzgFoV1nx8i2BlBz2HRhQb) - [[Base Implantação]]  Aula 04 - 00:00 <br>
 [Intune Adoption Kit](https://www.microsoft.com/en-us/download/details.aspx?id=58348) - Guias para usuários pós implantação <br>
+
+**Outros**
+
+[Configuração integração AD local para ingressar dispositivos no Intune de forma automática](https://www.youtube.com/watch?v=lJUSXRn1f7M&list=PL8wOnGMkSNmTzgFoV1nx8i2BlBz2HRhQb&index=8) <br>
