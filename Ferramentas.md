@@ -8,4 +8,5 @@
 [Intune Device add and Remove Tool](https://endusersupports.com/index.php/2025/01/12/intune-device-add-and-remove-tool/) <br>
 [Backup e restauração do Intune](https://github.com/jseerden/IntuneBackupAndRestore) - Backup e Restor do Intune<br>
 [Gerenciador de Politicas do Intune](https://cloudflow.be/intune-toolkit/#v025-alpha) <br>
+[Dsregtool](https://learn.microsoft.com/en-us/samples/azure-samples/dsregtool/dsregtool/) - Testar conectividade de maquinas local com a nuvem <br>
 
