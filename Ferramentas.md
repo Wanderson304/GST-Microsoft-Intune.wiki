@@ -2,7 +2,8 @@
 
 [WinTuner](https://jornada365.cloud/wintuner-descomplicando-o-deploy-de-apps-no-intune/) - Instalação de App<br>
 [IntuneWinAppUtil](https://gabrielluiz.com/2024/08/intunewinapputilgui/) - Converter instalador de App .msi para .intunewin <br>
-[Psappdeploytoolkit](https://psappdeploytoolkit.com/) - Personalizar app para instalação <br>
+[Psappdeploytoolkit](https://psappdeploytoolkit.com/) - Personalizar app para instalação COM CLI <br>
+[Psappdeploytoolkit GUI](https://www.oscc.be/sccm/configmgr/powershell/posh/intune/Powershell-App-deployment-toolkit-GUI/) - Personalizar app para instalação COM GUI <<br>
 
 [QLINKS](https://www.intuneqlinks.net/) - Vários Guias de configurações ... <br>
 [Intune Device Query](https://github.com/ugurkocde/IntuneDeviceQuery) - Scripts para consultas <br>
