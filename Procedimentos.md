@@ -8,3 +8,4 @@
 [How to DEPLOY Google Chrome Using Intune!](https://www.youtube.com/watch?v=0-iUD2FaQbI&list=PLY27VNfjvp0U5DOYtdNmAZBZ8AOzdJlDy&index=12) <br>
 [Prevent Access to CMD Prompt Using Intune!](https://www.youtube.com/watch?v=p_VLtWEnfmU&list=PLY27VNfjvp0U5DOYtdNmAZBZ8AOzdJlDy&index=19) <br>
 [Mapping SharePoint Library as Network folder using Intune](https://www.linkedin.com/pulse/mapping-sharepoint-library-network-folder-using-intune-el-jaziri-cteqe/?trackingId=mqJGj8RKRwupFcxVtBNMhQ%3D%3D) <br>
+[Instalando MICROSOFT 365 no AVD usando Microsoft Intune](https://www.youtube.com/watch?v=JYQaEfCVEys&list=PLfgPOcyAnrCa0zhZ9RWfzOmfurbncouk4&index=17) <br>
