@@ -11,3 +11,4 @@
 **Outros**
 
 [Configuração integração AD local para ingressar dispositivos no Intune de forma automática](https://www.youtube.com/watch?v=lJUSXRn1f7M&list=PL8wOnGMkSNmTzgFoV1nx8i2BlBz2HRhQb&index=8) <br>
+[Configurar Políticas de conformidade - Windows](https://www.youtube.com/watch?v=jfZJp3KAoq8&list=PL8wOnGMkSNmTzgFoV1nx8i2BlBz2HRhQb&index=11) - [[TOP]] <br>
