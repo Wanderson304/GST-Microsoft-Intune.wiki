@@ -10,3 +10,4 @@
 [Mapping SharePoint Library as Network folder using Intune](https://www.linkedin.com/pulse/mapping-sharepoint-library-network-folder-using-intune-el-jaziri-cteqe/?trackingId=mqJGj8RKRwupFcxVtBNMhQ%3D%3D) <br>
 [Instalando MICROSOFT 365 no AVD usando Microsoft Intune](https://www.youtube.com/watch?v=JYQaEfCVEys&list=PLfgPOcyAnrCa0zhZ9RWfzOmfurbncouk4&index=17) <br>
 [Como criar uma politica de Conformidade no Microsoft Intune](https://www.youtube.com/watch?v=CFxErxbF1sY) <br>
+[Mapear Biblioteca do SharePoint Via Intune](https://www.linkedin.com/posts/ricardo-barbosa-09745736_microsoftintune-sharepointonline-modernmanagement-activity-7345768183670210564-M5mM?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) <br>
